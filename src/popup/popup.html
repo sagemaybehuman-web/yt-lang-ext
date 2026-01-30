@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Language Learning</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="popup-header">
+      <h1>📚 YouTube Language Learning</h1>
+      <p class="subtitle">Learn English while watching videos</p>
+    </div>
+    
+    <div class="popup-content">
+      <div class="setting-group">
+        <label class="setting-label">
+          <span>Extension Enabled</span>
+          <input type="checkbox" id="enabled" checked>
+          <span class="toggle"></span>
+        </label>
+      </div>
+      
+      <div class="setting-group">
+        <label class="setting-label">Target Language</label>
+        <select id="targetLang">
+          <option value="zh" selected>中文 (Chinese)</option>
+          <option value="ja">日本語 (Japanese)</option>
+          <option value="ko">한국어 (Korean)</option>
+          <option value="es">Español (Spanish)</option>
+          <option value="fr">Français (French)</option>
+          <option value="de">Deutsch (German)</option>
+        </select>
+      </div>
+      
+      <div class="setting-group">
+        <label class="setting-label">
+          <span>Show Word Definitions</span>
+          <input type="checkbox" id="showDefs" checked>
+          <span class="toggle"></span>
+        </label>
+      </div>
+      
+      <div class="setting-group">
+        <label class="setting-label">
+          <span>Detect Phrases</span>
+          <input type="checkbox" id="detectPhrases" checked>
+          <span class="toggle"></span>
+        </label>
+      </div>
+    </div>
+    
+    <div class="popup-footer">
+      <p>Open a YouTube video with subtitles to start learning!</p>
+      <a href="https://github.com/sagemaybehuman/yt-lang-ext" target="_blank" class="github-link">
+        ⭐ Star on GitHub
+      </a>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
